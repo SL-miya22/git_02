@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介ページ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MY PROFILE</h1>
+        <p>自己紹介ページ</p>
+    </header>
+
+    <main>
+        <section class="profile">
+            <h2>プロフィール</h2>
+            <p><strong>名前：</strong>宮本 一星</p>
+            <p><strong>趣味：</strong>ゲーム・プログラミング</p>
+            <p><strong>好きなこと：</strong>PCやIT技術について学ぶこと</p>
+        </section>
+
+        <section class="about">
+            <h2>自己紹介</h2>
+            <p>
+                はじめまして。
+                私はプログラミングやゲームが好きです。
+                現在はHTMLやCSS、Pythonなどの勉強をしています。
+                将来はIT関係の仕事に就き、
+                自分のアイデアを形にできるようになりたいです。
+            </p>
+        </section>
+
+        <section class="goal">
+            <h2>今後の目標</h2>
+            <p>
+                プログラミングの知識を増やし、
+                自分でWebサイトやアプリを開発できるようになることです。
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Profile</p>
+    </footer>
+
+</body>
+</html>
